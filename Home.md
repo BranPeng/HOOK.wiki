@@ -15,3 +15,11 @@ Welcome to the HOOK wiki!
 [iOS APP签名机制详解](https://juejin.im/post/5c45df0b5188251ec071732f)
 
 [iOS 逆向之 Cycript 高级玩法（非越狱） & .cy文件的封装](https://juejin.im/post/5cb171636fb9a068b52fb2b6)
+
+[由「抖音二进制文件重排」想到的](https://blog.csdn.net/majiakun1/article/details/99412944)
+
+[抖音研发实践：基于二进制文件重排的解决方案 APP启动速度提升超15% ](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247485101&idx=1&sn=abbbb6da1aba37a04047fc210363bcc9&scene=21#wechat_redirect)
+
+[Hook static initializers ](https://mp.weixin.qq.com/s?__biz=MzUxMTkwNDg0OQ==&mid=2247483712&idx=1&sn=39ba41961f13c5368294bda064c83c15&scene=21#wechat_redirect)
+
+[抖音研发实践：基于二进制文件重排的解决方案 APP启动速度提升超15%](https://blog.csdn.net/majiakun1/article/details/99412820)
